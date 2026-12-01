@@ -4,7 +4,7 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{1803B7D0-F136-472D-B076-59D53B5A46B8}</ProjectGuid>
+    <ProjectGuid>{0DEBD5A1-57D8-4135-ADA2-E23EC1E41520}</ProjectGuid>
     <OutputType>WinExe</OutputType>
     <RootNamespace>ZoneControl</RootNamespace>
     <AssemblyName>ZoneControl</AssemblyName>
