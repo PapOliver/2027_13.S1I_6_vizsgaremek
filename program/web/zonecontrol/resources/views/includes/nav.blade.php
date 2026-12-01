@@ -7,10 +7,6 @@
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
       <ul class="navbar-nav me-auto mb-2 mb-lg-0">
         @auth
-
-          <li class="nav-item ms-lg-auto">
-            <a href="{{ route('profile') }}" class="nav-link">Profil</a>
-          </li>
           <li class="nav-item ms-lg-auto">
             <span class="nav-link">Szállodák</span>
           </li>
