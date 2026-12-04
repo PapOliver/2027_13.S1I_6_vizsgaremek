@@ -31,6 +31,7 @@
     @include('includes.nav')
         <div class="ms-auto d-flex align-items-center gap-3 text-body-secondary small">
             <span class="d-none d-md-inline">HU · HUF</span>
+            <span class="badge rounded-pill bg-body-secondary text-secondary d-none d-sm-inline">U</span>
         </div>
     </div>
 </header>

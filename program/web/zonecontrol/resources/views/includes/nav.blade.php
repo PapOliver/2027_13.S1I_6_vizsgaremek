@@ -32,28 +32,26 @@
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <div class="ms-auto d-flex align-items-center gap-3 text-body-secondary small">
-        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-          @auth
-            <li class="nav-item ms-lg-auto">
-              <a class="btn btn-outline-secondary btn-sm">Szállodák</a>
-            </li>
-            <li class="nav-item ms-lg-auto">
-              <a class="btn btn-outline-secondary btn-sm">Kedvenceim</a>
-            </li>
-            <li class="nav-item ms-lg-auto">
-                <a class="btn btn-outline-secondary btn-sm">Foglalásaim</a>
-            </li>
-            <li class="nav-item ms-lg-auto">
-              <a class="btn btn-outline-secondary btn-sm" href="/home" onclick="event.preventDefault(); document.getElementById('logout-form').submit();">Kijelentezés</a>
-              <form id="logout-form" action="/logout" method="POST" >
-                @csrf
-              </form>
-            </li>    
-            <li class="nav-item ms-lg-auto">
-              <a class="btn btn-outline-secondary btn-sm" href="{{ route('profile') }}">Saját fiók</a> 
-            </li>
-        </div>
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        @auth
+          <li class="nav-item ms-lg-auto">
+            <a class="btn btn-outline-secondary btn-sm">Szállodák</a>
+          </li>
+          <li class="nav-item ms-lg-auto">
+            <a class="btn btn-outline-secondary btn-sm">Kedvenceim</a>
+          </li>
+          <li class="nav-item ms-lg-auto">
+            <a class="btn btn-outline-secondary btn-sm">Foglalásaim</a>
+          </li>
+          <li class="nav-item ms-lg-auto">
+            <a class="btn btn-outline-secondary btn-sm" href="/home" onclick="event.preventDefault(); document.getElementById('logout-form').submit();">Kijelentezés</a>
+            <form id="logout-form" action="/logout" method="POST" >
+              @csrf
+            </form>
+          </li>
+          <li class="nav-item ms-lg-auto">
+            <a class="btn btn-outline-secondary btn-sm" href="{{ route('profile') }}">Saját fiók</a>
+          </li>
         @else
 
         <li class="nav-item ms-lg-auto">
