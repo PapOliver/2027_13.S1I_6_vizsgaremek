@@ -36,6 +36,7 @@
             this.rJelszoBe = new System.Windows.Forms.TextBox();
             this.rEmailBe = new System.Windows.Forms.TextBox();
             this.jelszoMegj = new System.Windows.Forms.Button();
+            this.hibasEmail = new System.Windows.Forms.Label();
             this.tableLayoutPanel1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -46,7 +47,7 @@
             this.tableLayoutPanel1.ColumnCount = 3;
             this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 47.35883F));
             this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 52.64117F));
-            this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 258F));
+            this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 260F));
             this.tableLayoutPanel1.Controls.Add(this.rBeLabel, 1, 1);
             this.tableLayoutPanel1.Controls.Add(this.rEmailLabel, 1, 2);
             this.tableLayoutPanel1.Controls.Add(this.rjelszoLabel, 1, 4);
@@ -54,7 +55,8 @@
             this.tableLayoutPanel1.Controls.Add(this.rJelszoBe, 1, 5);
             this.tableLayoutPanel1.Controls.Add(this.rEmailBe, 1, 3);
             this.tableLayoutPanel1.Controls.Add(this.jelszoMegj, 2, 5);
-            this.tableLayoutPanel1.Location = new System.Drawing.Point(-1, -1);
+            this.tableLayoutPanel1.Controls.Add(this.hibasEmail, 2, 3);
+            this.tableLayoutPanel1.Location = new System.Drawing.Point(152, 72);
             this.tableLayoutPanel1.Name = "tableLayoutPanel1";
             this.tableLayoutPanel1.RowCount = 8;
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 42.85714F));
@@ -65,7 +67,7 @@
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 67F));
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 51F));
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 106F));
-            this.tableLayoutPanel1.Size = new System.Drawing.Size(811, 450);
+            this.tableLayoutPanel1.Size = new System.Drawing.Size(813, 450);
             this.tableLayoutPanel1.TabIndex = 0;
             // 
             // rBeLabel
@@ -87,10 +89,10 @@
             this.rEmailLabel.Font = new System.Drawing.Font("Times New Roman", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
             this.rEmailLabel.ForeColor = System.Drawing.Color.Black;
             this.rEmailLabel.Location = new System.Drawing.Point(264, 91);
-            this.rEmailLabel.MaximumSize = new System.Drawing.Size(285, 40);
-            this.rEmailLabel.MinimumSize = new System.Drawing.Size(285, 40);
+            this.rEmailLabel.MaximumSize = new System.Drawing.Size(130, 40);
+            this.rEmailLabel.MinimumSize = new System.Drawing.Size(130, 40);
             this.rEmailLabel.Name = "rEmailLabel";
-            this.rEmailLabel.Size = new System.Drawing.Size(285, 40);
+            this.rEmailLabel.Size = new System.Drawing.Size(130, 40);
             this.rEmailLabel.TabIndex = 1;
             this.rEmailLabel.Text = "E-mail cím";
             this.rEmailLabel.TextAlign = System.Drawing.ContentAlignment.BottomLeft;
@@ -119,6 +121,7 @@
             this.rBelepes.TabIndex = 3;
             this.rBelepes.Text = "Belépés a recepcióra";
             this.rBelepes.UseVisualStyleBackColor = false;
+            this.rBelepes.Click += new System.EventHandler(this.rBelepes_Click);
             // 
             // rJelszoBe
             // 
@@ -127,7 +130,7 @@
             this.rJelszoBe.MaximumSize = new System.Drawing.Size(283, 40);
             this.rJelszoBe.MinimumSize = new System.Drawing.Size(283, 40);
             this.rJelszoBe.Name = "rJelszoBe";
-            this.rJelszoBe.Size = new System.Drawing.Size(283, 29);
+            this.rJelszoBe.Size = new System.Drawing.Size(283, 40);
             this.rJelszoBe.TabIndex = 5;
             // 
             // rEmailBe
@@ -137,7 +140,7 @@
             this.rEmailBe.MaximumSize = new System.Drawing.Size(283, 40);
             this.rEmailBe.MinimumSize = new System.Drawing.Size(283, 40);
             this.rEmailBe.Name = "rEmailBe";
-            this.rEmailBe.Size = new System.Drawing.Size(283, 29);
+            this.rEmailBe.Size = new System.Drawing.Size(283, 40);
             this.rEmailBe.TabIndex = 4;
             this.rEmailBe.TextChanged += new System.EventHandler(this.rEmailBe_TextChanged);
             // 
@@ -151,15 +154,29 @@
             this.jelszoMegj.UseVisualStyleBackColor = true;
             this.jelszoMegj.Click += new System.EventHandler(this.jelszoMegj_Click);
             // 
+            // hibasEmail
+            // 
+            this.hibasEmail.AutoSize = true;
+            this.hibasEmail.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.hibasEmail.ForeColor = System.Drawing.Color.Red;
+            this.hibasEmail.Location = new System.Drawing.Point(555, 139);
+            this.hibasEmail.MaximumSize = new System.Drawing.Size(170, 40);
+            this.hibasEmail.MinimumSize = new System.Drawing.Size(170, 40);
+            this.hibasEmail.Name = "hibasEmail";
+            this.hibasEmail.Size = new System.Drawing.Size(170, 40);
+            this.hibasEmail.TabIndex = 7;
+            this.hibasEmail.Text = "Nem megfelelő formátum";
+            this.hibasEmail.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(1107, 597);
             this.Controls.Add(this.tableLayoutPanel1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.Fixed3D;
             this.Name = "Form1";
-            this.Text = "Form1";
+            this.Text = "Bejelentkezés";
             this.Load += new System.EventHandler(this.Form1_Load);
             this.tableLayoutPanel1.ResumeLayout(false);
             this.tableLayoutPanel1.PerformLayout();
@@ -178,6 +195,7 @@
         private System.Windows.Forms.TextBox rEmailBe;
         private System.Windows.Forms.TextBox rJelszoBe;
         private System.Windows.Forms.Button jelszoMegj;
+        private System.Windows.Forms.Label hibasEmail;
     }
 }
 

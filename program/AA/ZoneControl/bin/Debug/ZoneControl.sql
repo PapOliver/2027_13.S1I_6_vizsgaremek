@@ -82,6 +82,15 @@ CREATE TABLE `telepules`(
     `irszam` VARCHAR(255) NOT NULL
 );
 
+CREATE TABLE recepcios (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  nev varchar(250),
+  email varchar(250),
+  jelszo varchar(250),
+  telszam varchar(250),
+  hotelid int
+);
+
 ALTER TABLE
     `reszlegFoglalas` ADD CONSTRAINT `reszlegfoglalas_vendegid_foreign` FOREIGN KEY(`vendegId`) REFERENCES `vendeg`(`id`);
 ALTER TABLE
@@ -106,3 +115,8 @@ ALTER TABLE
     `hotelek` ADD CONSTRAINT `hotelek_telepulesid_foreign` FOREIGN KEY(`telepulesId`) REFERENCES `telepules`(`id`);
 ALTER TABLE
     `foglalasok` ADD CONSTRAINT `foglalasok_vendegid_foreign` FOREIGN KEY(`vendegId`) REFERENCES `vendeg`(`id`);
+
+INSERT INTO recepcios (nev, email, jelszo, telszam) VALUES
+('Kovács Péter', 'kovacs.peter@szelmalom.hu', 'Titkos123!', '+36301234567'),
+('Nagy Eszter', 'nagy.eszter@szelmalom.hu', 'Jelszo2026#', '+36209876543'),
+('Szabó Bence', 'szabo.bence@szelmalom.hu', 'BencePass99', '+36705554433');

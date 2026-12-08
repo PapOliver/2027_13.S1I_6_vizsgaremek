@@ -76,3 +76,4 @@ C:\Users\csurimartin\Documents\GitHub\2027_13.S1I_6_vizsgaremek\program\AA\ZoneC
 C:\Users\csurimartin\Documents\GitHub\2027_13.S1I_6_vizsgaremek\program\AA\ZoneControl\obj\Debug\ZoneCont.E2457F0D.Up2Date
 C:\Users\csurimartin\Documents\GitHub\2027_13.S1I_6_vizsgaremek\program\AA\ZoneControl\obj\Debug\ZoneControl.exe
 C:\Users\csurimartin\Documents\GitHub\2027_13.S1I_6_vizsgaremek\program\AA\ZoneControl\obj\Debug\ZoneControl.pdb
+C:\Users\csurimartin\Downloads\ZoneControl\obj\Debug\ZoneControl.Form2.resources
