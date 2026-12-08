@@ -1,0 +1,4 @@
+
+Gombok színe: (22, 85, 63)
+Szöveg színe: fekete, szürke, (22, 85, 63)
+Mellékes szöveg: szürke
