@@ -228,7 +228,7 @@ body {
                                     </span>
                                     @enderror
 
-                                    <button class="btn btn-outline-success py-2" type="button" aria-label="Jelszó megjelenítése">Megjelenítés</button>
+                                    <button class="btn btn-outline-success py-2" type="button" aria-label="Jelszó megjelenítése" id="togglePassword">Megjelenítés</button>
                                 </div>
                             </div>
 
@@ -246,7 +246,7 @@ body {
                                         autocomplete="password-confirm"
                                         required
                                     >
-                                    <button class="btn btn-outline-success py-2" type="button" aria-label="Jelszó megjelenítése">Megjelenítés</button>
+                                    <button class="btn btn-outline-success py-2" type="button" aria-label="Jelszó megjelenítése" id="togglePassword2">Megjelenítés</button>
                                 </div>
                             </div>
 
@@ -263,18 +263,39 @@ body {
                         </form>
                     </div>
                 </div>
-
-                <footer class="d-flex flex-column flex-sm-row justify-content-between align-items-start align-items-sm-center gap-2 pt-4 small text-secondary">
-                    <span>© {{ date('Y') }} ZoneControl</span>
-                    <nav class="d-flex gap-3" aria-label="További információk">
-                        <a class="link-secondary link-underline-opacity-0" href="#">Adatvédelem</a>
-                        <a class="link-secondary link-underline-opacity-0" href="#">Feltételek</a>
-                        <a class="link-secondary link-underline-opacity-0" href="#">Segítség</a>
-                    </nav>
-                </footer>
             </div>
         </section>
     </div>
 </main>
 </body>
 </html>
+
+
+<script>
+
+    const toggleBtn = document.getElementById('togglePassword');
+    const passwordInput = document.getElementById('password');
+
+    toggleBtn.addEventListener('click', function () {
+        
+        const isPassword = passwordInput.getAttribute('type') === 'password';
+        passwordInput.setAttribute('type', isPassword ? 'text' : 'password');
+        
+        this.textContent = isPassword ? 'Elrejtés' : 'Megjelenítés';
+    });
+
+
+
+    const toggleBtn2 = document.getElementById('togglePassword2');
+    const passwordInput2 = document.getElementById('password-confirm');
+
+    toggleBtn2.addEventListener('click', function () {
+        
+        const isPassword2 = passwordInput2.getAttribute('type') === 'password-confirm';
+        passwordInput2.setAttribute('type', isPassword2 ? 'text' : 'password-confirm');
+        
+        this.textContent = isPassword2 ? 'Elrejtés' : 'Megjelenítés';
+    });
+</script>
+
+@include('includes.foot')
