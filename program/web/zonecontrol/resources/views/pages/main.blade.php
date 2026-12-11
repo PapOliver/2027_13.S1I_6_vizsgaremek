@@ -113,10 +113,6 @@
     <p class="text-center text-body-secondary small mt-3 mb-4" id="filterStatus">Mindent megmutatunk a legnagyobb sűrűséggel.</p>
 </main>
 
-<footer class="border-top text-body-secondary small">
-    <div class="container py-3 d-flex flex-column flex-sm-row align-items-sm-center gap-2"><span>© 2026 ZoneControl · Élmények hangolva</span><div class="ms-sm-auto d-flex flex-wrap gap-3"><a class="link-secondary text-decoration-none" href="#">Adatvédelem</a><a class="link-secondary text-decoration-none" href="#">Felhasználási feltételek</a><a class="link-secondary text-decoration-none" href="#">Segítség</a></div></div>
-</footer>
-
 <script>
 const priceRange = document.getElementById('priceRange');
 const priceValue = document.getElementById('priceValue');

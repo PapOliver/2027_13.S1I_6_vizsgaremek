@@ -22,6 +22,7 @@
     --bs-btn-active-border-color: var(--bs-primary);
 }
 
+
 </style>
 
 
@@ -35,13 +36,13 @@
       <ul class="navbar-nav me-auto mb-2 mb-lg-0">
         @auth
           <li class="nav-item ms-lg-auto">
-            <a class="btn btn-outline-secondary btn-sm">Szállodák</a>
+            <a class="btn btn-outline-secondary btn-sm" href="{{ route('main') }}">Szállodák</a>
           </li>
           <li class="nav-item ms-lg-auto">
-            <a class="btn btn-outline-secondary btn-sm">Kedvenceim</a>
+            <a class="btn btn-outline-secondary btn-sm" href="{{ route('favorites') }}">Kedvenceim</a>
           </li>
           <li class="nav-item ms-lg-auto">
-            <a class="btn btn-outline-secondary btn-sm">Foglalásaim</a>
+            <a class="btn btn-outline-secondary btn-sm" href="{{ route('bookings') }}">Foglalásaim</a>
           </li>
           <li class="nav-item ms-lg-auto">
             <a class="btn btn-outline-secondary btn-sm" href="/home" onclick="event.preventDefault(); document.getElementById('logout-form').submit();">Kijelentezés</a>

@@ -5,7 +5,7 @@
 
 use Illuminate\Support\Facades\DB;
 
-$nemzetiseg = DB::table('vendeg')
+$random = DB::table('vendeg')
     ->join('foglalasok', 'vendeg.foglalasId', '=', 'foglalasok.id')
     ->where('vendeg.nev', '{{ auth()->user()->vNev }}')
     ->value('foglalasok.id');
@@ -13,6 +13,7 @@ $nemzetiseg = DB::table('vendeg')
 -->
 
 @section('content')
+@include('includes.head')
     <div class="row">
         <div class="col-12 col-md-6">
             <h1>Saját profil</h1>
@@ -73,7 +74,6 @@ $nemzetiseg = DB::table('vendeg')
         <div class="col-12 col-md-6">
             <P>Eddigi forgalások</P>
             <ul>
-                
             </ul>
         </div>
     </div>

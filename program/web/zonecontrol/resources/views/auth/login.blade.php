@@ -1,10 +1,4 @@
-<!DOCTYPE html>
-<html lang="hu">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bejelentkezés | ZoneControl</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+@include('includes.head')
 <style>
 
 :root {
@@ -146,7 +140,7 @@ body {
                                     </span>
                                     @enderror
 
-                                    <button class="btn btn-outline-success py-2" type="button">Megjelenítés</button>
+                                    <button class="btn btn-outline-success py-2" type="button" id="togglePassword">Megjelenítés</button>
                                 </div>
                             </div>
 
@@ -165,18 +159,23 @@ body {
                         </form>
                     </div>
                 </div>
-
-                <footer class="d-flex flex-column flex-sm-row justify-content-between align-items-start align-items-sm-center gap-2 pt-4 small text-secondary">
-                    <span>© {{ date('Y') }} ZoneControl</span>
-                    <nav class="d-flex gap-3" aria-label="További információk">
-                        <a class="link-secondary link-underline-opacity-0" href="#">Adatvédelem</a>
-                        <a class="link-secondary link-underline-opacity-0" href="#">Feltételek</a>
-                        <a class="link-secondary link-underline-opacity-0" href="#">Segítség</a>
-                    </nav>
-                </footer>
             </div>
         </section>
     </div>
 </main>
 </body>
 </html>
+
+<script>
+    const toggleBtn = document.getElementById('togglePassword');
+    const passwordInput = document.getElementById('password');
+    toggleBtn.addEventListener('click', function () 
+    {
+        
+        const isPassword = passwordInput.getAttribute('type') === 'password';
+        passwordInput.setAttribute('type', isPassword ? 'text' : 'password');
+        this.textContent = isPassword ? 'Elrejtés' : 'Megjelenítés';
+    });
+</script>
+
+@include('includes.foot')
