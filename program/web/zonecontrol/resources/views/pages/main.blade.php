@@ -28,8 +28,11 @@
 <header class="bg-white border-bottom shadow-sm">
     <div class="container d-flex align-items-center gap-3 py-3">
         <a class="text-primary text-decoration-none fs-4 me-lg-4" href="/">ZoneControl</a>
-@include('includes.nav')
-        <div class="ms-auto d-flex align-items-center gap-3 text-body-secondary small"><span class="d-none d-md-inline">HU · HUF</span><span class="badge rounded-pill bg-body-secondary text-secondary d-none d-sm-inline">U</span> <a class="btn btn-outline-secondary btn-sm" href="{{ route('profile') }}">Saját fiók</a> </div>
+    @include('includes.nav')
+        <div class="ms-auto d-flex align-items-center gap-3 text-body-secondary small">
+            <span class="d-none d-md-inline">HU · HUF</span>
+            <span class="badge rounded-pill bg-body-secondary text-secondary d-none d-sm-inline">U</span>
+        </div>
     </div>
 </header>
 
@@ -109,10 +112,6 @@
     </section>
     <p class="text-center text-body-secondary small mt-3 mb-4" id="filterStatus">Mindent megmutatunk a legnagyobb sűrűséggel.</p>
 </main>
-
-<footer class="border-top text-body-secondary small">
-    <div class="container py-3 d-flex flex-column flex-sm-row align-items-sm-center gap-2"><span>© 2026 ZoneControl · Élmények hangolva</span><div class="ms-sm-auto d-flex flex-wrap gap-3"><a class="link-secondary text-decoration-none" href="#">Adatvédelem</a><a class="link-secondary text-decoration-none" href="#">Felhasználási feltételek</a><a class="link-secondary text-decoration-none" href="#">Segítség</a></div></div>
-</footer>
 
 <script>
 const priceRange = document.getElementById('priceRange');

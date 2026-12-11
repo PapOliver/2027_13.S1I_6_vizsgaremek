@@ -60,7 +60,7 @@ class AuthenticationTest extends TestCase
         $response->assertRedirect('/');
     }
 
-    public function test_profile_displays_the_authenticated_users_details(): void
+    public function test_profile_display(): void
     {
         $user = User::factory()->create([
             'vNev' => 'Teszt Elek',
