@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\csurimartin\\Downloads\\ZoneControl\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{0DEBD5A1-57D8-4135-ADA2-E23EC1E41520}|ZoneControl.csproj|c:\\users\\csurimartin\\downloads\\zonecontrol\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DEBD5A1-57D8-4135-ADA2-E23EC1E41520}|ZoneControl.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{0DEBD5A1-57D8-4135-ADA2-E23EC1E41520}|ZoneControl.csproj|c:\\users\\csurimartin\\downloads\\zonecontrol\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{0DEBD5A1-57D8-4135-ADA2-E23EC1E41520}|ZoneControl.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
@@ -19,6 +23,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\csurimartin\\Downloads\\ZoneControl\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\csurimartin\\Downloads\\ZoneControl\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T08:24:36.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "C:\\Users\\csurimartin\\Downloads\\ZoneControl\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
