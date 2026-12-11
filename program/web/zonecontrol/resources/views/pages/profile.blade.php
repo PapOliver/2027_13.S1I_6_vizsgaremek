@@ -1,19 +1,34 @@
 @extends('layouts.app')
 @section('title', '| ' . auth()->user()->vNev)
 
-<!--
-
-use Illuminate\Support\Facades\DB;
-
-$random = DB::table('vendeg')
-    ->join('foglalasok', 'vendeg.foglalasId', '=', 'foglalasok.id')
-    ->where('vendeg.nev', '{{ auth()->user()->vNev }}')
-    ->value('foglalasok.id');
-
--->
 
 @section('content')
 @include('includes.head')
+
+<style>
+:root {
+    --bs-primary: #3f706b;
+    --bs-primary-rgb: 63, 112, 107;
+    --bs-body-color: #60706c;
+    --bs-body-color-rgb: 96, 112, 108;
+    --bs-body-bg: #fbfcfb;
+    --bs-body-bg-rgb: 251, 252, 251;
+    --bs-secondary-color: #9da9a5;
+    --bs-border-color: #e8eeec;
+    --bs-secondary-bg: #f8faf9;
+    --bs-tertiary-bg: #fbfcfb;
+}
+.btn-primary {
+    --bs-btn-color: var(--bs-white);
+    --bs-btn-bg: var(--bs-primary);
+    --bs-btn-border-color: var(--bs-primary);
+    --bs-btn-hover-color: var(--bs-white);
+    --bs-btn-hover-bg: var(--bs-primary);
+    --bs-btn-hover-border-color: var(--bs-primary);
+    --bs-btn-active-bg: var(--bs-primary);
+    --bs-btn-active-border-color: var(--bs-primary);
+}
+</style>
     <div class="row">
         <div class="col-12 col-md-6">
             <h1>Saját profil</h1>
@@ -50,19 +65,19 @@ $random = DB::table('vendeg')
 
                     <div class="form-group mb-3">
                         <label for="current_password" class="form-label">Jelenlegi Jelszó</label>
-                        <input type="password" class="form-control" id="current_password" name="current_password" required>
+                        <input type="password" class="form-control py-2" id="current_password" name="current_password" required>
                     </div>
 
                     <div class="form-group mb-3">
                         <label for="new_password" class="form-label">Új Jelszó</label>
-                        <input type="password" class="form-control" id="new_password" name="new_password" required>
+                        <input type="password" class="form-control py-2" id="new_password" name="new_password" required>
                     </div>
                     <div class="form-group mb-3">
                         <label for="new_password_confirmation" class="form-label">Új Jelszó Megerősítése</label>
-                        <input type="password" class="form-control" id="new_password_confirmation" name="new_password_confirmation" required>
+                        <input type="password" class="form-control py-2" id="new_password_confirmation" name="new_password_confirmation" required>
                     </div>
                     <button type="submit" class="btn btn-primary">Jelszó Megváltoztatása</button>
-
+    
                 </form>
             </div>
         </div>    
@@ -72,8 +87,14 @@ $random = DB::table('vendeg')
 
     <div class="row">
         <div class="col-12 col-md-6">
-            <P>Eddigi forgalások</P>
+            <P>Eddigi foglalások</P>
+    
             <ul>
+                @forelse ($foglalasok as $foglalas)
+                    <li>{{ $foglalas->nev }}</li>
+                @empty
+                    <li>Nincs foglalás.</li>
+                @endforelse
             </ul>
         </div>
     </div>

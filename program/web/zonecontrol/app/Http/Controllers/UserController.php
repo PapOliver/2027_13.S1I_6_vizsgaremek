@@ -6,7 +6,7 @@
     use Illuminate\Database\QueryException;
     use Illuminate\Http\Request;
     use Illuminate\Support\Facades\Hash;
-    
+    use Illuminate\Support\Facades\DB;
 
     class UserController
     {
@@ -22,5 +22,17 @@
             $user->save();
 
             return redirect('/profile')->with('success', 'Password changed successfully.');
+        }
+
+        public function foglalasok()
+        {
+            $foglalasok = DB::table('vendeg')
+                ->join('foglalasok', 'vendeg.foglalasId', '=', 'foglalasok.id')
+                ->join('hotelek', 'foglalasok.hotelAz', '=', 'hotelek.id')
+                    ->where('vendeg.vNev', auth()->user()->vNev)
+                        ->select('hotelek.nev')
+                            ->get();
+
+            return view('pages.profile', compact('foglalasok'));
         }
     }

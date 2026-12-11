@@ -291,8 +291,8 @@ body {
 
     toggleBtn2.addEventListener('click', function () {
         
-        const isPassword2 = passwordInput2.getAttribute('type') === 'password-confirm';
-        passwordInput2.setAttribute('type', isPassword2 ? 'text' : 'password-confirm');
+        const isPassword2 = passwordInput2.getAttribute('type') === 'password';
+        passwordInput2.setAttribute('type', isPassword2 ? 'text' : 'password');
         
         this.textContent = isPassword2 ? 'Elrejtés' : 'Megjelenítés';
     });

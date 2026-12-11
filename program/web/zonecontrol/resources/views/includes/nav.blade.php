@@ -45,7 +45,7 @@
             <a class="btn btn-outline-secondary btn-sm" href="{{ route('bookings') }}">Foglalásaim</a>
           </li>
           <li class="nav-item ms-lg-auto">
-            <a class="btn btn-outline-secondary btn-sm" href="/home" onclick="event.preventDefault(); document.getElementById('logout-form').submit();">Kijelentezés</a>
+            <a class="btn btn-outline-secondary btn-sm" href="/login" onclick="event.preventDefault(); document.getElementById('logout-form').submit();">Kijelentezés</a>
             <form id="logout-form" action="/logout" method="POST" >
               @csrf
             </form>
