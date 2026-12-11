@@ -26,6 +26,10 @@ namespace ZoneControl
             aktRecLabel.ForeColor = Color.FromArgb(22, 85, 63);
             aktRecNev.Text = aktualisRecepcios;
             aktRecNev.ForeColor = Color.Gray;
+            
+
         }
+
+        
     }
 }

@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             this.tableLayoutPanel1 = new System.Windows.Forms.TableLayoutPanel();
             this.rBeLabel = new System.Windows.Forms.Label();
             this.rEmailLabel = new System.Windows.Forms.Label();
@@ -47,7 +48,7 @@
             this.tableLayoutPanel1.ColumnCount = 3;
             this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 47.35883F));
             this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 52.64117F));
-            this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 260F));
+            this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 261F));
             this.tableLayoutPanel1.Controls.Add(this.rBeLabel, 1, 1);
             this.tableLayoutPanel1.Controls.Add(this.rEmailLabel, 1, 2);
             this.tableLayoutPanel1.Controls.Add(this.rjelszoLabel, 1, 4);
@@ -67,7 +68,7 @@
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 67F));
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 51F));
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 106F));
-            this.tableLayoutPanel1.Size = new System.Drawing.Size(813, 450);
+            this.tableLayoutPanel1.Size = new System.Drawing.Size(814, 451);
             this.tableLayoutPanel1.TabIndex = 0;
             // 
             // rBeLabel
@@ -88,7 +89,7 @@
             this.rEmailLabel.AutoSize = true;
             this.rEmailLabel.Font = new System.Drawing.Font("Times New Roman", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
             this.rEmailLabel.ForeColor = System.Drawing.Color.Black;
-            this.rEmailLabel.Location = new System.Drawing.Point(264, 91);
+            this.rEmailLabel.Location = new System.Drawing.Point(264, 92);
             this.rEmailLabel.MaximumSize = new System.Drawing.Size(130, 40);
             this.rEmailLabel.MinimumSize = new System.Drawing.Size(130, 40);
             this.rEmailLabel.Name = "rEmailLabel";
@@ -102,7 +103,7 @@
             this.rjelszoLabel.AutoSize = true;
             this.rjelszoLabel.Font = new System.Drawing.Font("Times New Roman", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
             this.rjelszoLabel.ForeColor = System.Drawing.Color.Black;
-            this.rjelszoLabel.Location = new System.Drawing.Point(264, 183);
+            this.rjelszoLabel.Location = new System.Drawing.Point(264, 184);
             this.rjelszoLabel.MinimumSize = new System.Drawing.Size(285, 40);
             this.rjelszoLabel.Name = "rjelszoLabel";
             this.rjelszoLabel.Size = new System.Drawing.Size(285, 40);
@@ -115,7 +116,7 @@
             this.rBelepes.BackColor = System.Drawing.Color.SeaGreen;
             this.rBelepes.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
             this.rBelepes.ForeColor = System.Drawing.Color.White;
-            this.rBelepes.Location = new System.Drawing.Point(264, 295);
+            this.rBelepes.Location = new System.Drawing.Point(264, 296);
             this.rBelepes.Name = "rBelepes";
             this.rBelepes.Size = new System.Drawing.Size(285, 45);
             this.rBelepes.TabIndex = 3;
@@ -126,7 +127,7 @@
             // rJelszoBe
             // 
             this.rJelszoBe.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
-            this.rJelszoBe.Location = new System.Drawing.Point(264, 228);
+            this.rJelszoBe.Location = new System.Drawing.Point(264, 229);
             this.rJelszoBe.MaximumSize = new System.Drawing.Size(283, 40);
             this.rJelszoBe.MinimumSize = new System.Drawing.Size(283, 40);
             this.rJelszoBe.Name = "rJelszoBe";
@@ -136,7 +137,7 @@
             // rEmailBe
             // 
             this.rEmailBe.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
-            this.rEmailBe.Location = new System.Drawing.Point(264, 142);
+            this.rEmailBe.Location = new System.Drawing.Point(264, 143);
             this.rEmailBe.MaximumSize = new System.Drawing.Size(283, 40);
             this.rEmailBe.MinimumSize = new System.Drawing.Size(283, 40);
             this.rEmailBe.Name = "rEmailBe";
@@ -147,7 +148,7 @@
             // jelszoMegj
             // 
             this.jelszoMegj.Image = global::ZoneControl.Properties.Resources.jelszoNo;
-            this.jelszoMegj.Location = new System.Drawing.Point(555, 228);
+            this.jelszoMegj.Location = new System.Drawing.Point(555, 229);
             this.jelszoMegj.Name = "jelszoMegj";
             this.jelszoMegj.Size = new System.Drawing.Size(42, 40);
             this.jelszoMegj.TabIndex = 6;
@@ -159,7 +160,7 @@
             this.hibasEmail.AutoSize = true;
             this.hibasEmail.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
             this.hibasEmail.ForeColor = System.Drawing.Color.Red;
-            this.hibasEmail.Location = new System.Drawing.Point(555, 139);
+            this.hibasEmail.Location = new System.Drawing.Point(555, 140);
             this.hibasEmail.MaximumSize = new System.Drawing.Size(170, 40);
             this.hibasEmail.MinimumSize = new System.Drawing.Size(170, 40);
             this.hibasEmail.Name = "hibasEmail";
@@ -175,6 +176,7 @@
             this.ClientSize = new System.Drawing.Size(1107, 597);
             this.Controls.Add(this.tableLayoutPanel1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.Fixed3D;
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "Form1";
             this.Text = "Bejelentkezés";
             this.Load += new System.EventHandler(this.Form1_Load);

@@ -103,7 +103,7 @@ namespace ZoneControl
             }
             else
             {
-                
+                MessageBox.Show("Hibás e-mail cím vagy jelszó!");
             }
         }
     }
